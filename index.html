@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal profile of Aman Raj – a passionate developer building creative digital experiences." />
+  <title>Aman Raj | Developer & Creator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a class="logo" href="#hero">AR</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-auth" id="navAuth">
+        <a href="login.html" class="btn btn-nav-login" id="loginBtn">Log In</a>
+        <a href="signup.html" class="btn btn-nav-signup" id="signupBtn">Sign Up</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-glow glow-1"></div>
+    <div class="hero-bg-glow glow-2"></div>
+    <div class="hero-content">
+      <div class="avatar-wrapper">
+        <div class="avatar" id="avatar">AR</div>
+        <div class="avatar-ring"></div>
+      </div>
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Aman Raj</h1>
+      <p class="hero-title">
+        <span class="typed-text" id="typedText"></span><span class="cursor">|</span>
+      </p>
+      <p class="hero-tagline">I build thoughtful digital experiences that make an impact.</p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary" id="ctaContact">Get in Touch</a>
+        <a href="#about" class="btn btn-secondary" id="ctaAbout">Learn More</a>
+      </div>
+      <div class="scroll-indicator">
+        <div class="scroll-dot"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-label">Introduction</div>
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-card glass-card reveal">
+          <div class="about-icon">🚀</div>
+          <h3>Who I Am</h3>
+          <p>
+            I'm a passionate full-stack developer and creative problem-solver based in India.
+            I love turning complex ideas into elegant, user-friendly applications that create
+            real value for people.
+          </p>
+        </div>
+        <div class="about-card glass-card reveal" style="--delay: 0.1s">
+          <div class="about-icon">💡</div>
+          <h3>What I Do</h3>
+          <p>
+            From crafting pixel-perfect UIs to architecting robust backends, I thrive across
+            the full development stack. I specialise in building scalable web apps using
+            modern technologies.
+          </p>
+        </div>
+        <div class="about-card glass-card reveal" style="--delay: 0.2s">
+          <div class="about-icon">🎯</div>
+          <h3>My Mission</h3>
+          <p>
+            I'm driven by a desire to use technology to make education and digital tools
+            accessible to everyone — especially underserved communities. Every line of code
+            I write has a purpose.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-label">Expertise</div>
+      <h2 class="section-title">Skills & Technologies</h2>
+
+      <div class="skills-categories">
+
+        <!-- Frontend -->
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title">
+            <span class="skill-group-icon">🖥️</span> Frontend
+          </h3>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="95">HTML5</span>
+            <span class="skill-tag" data-level="90">CSS3</span>
+            <span class="skill-tag" data-level="90">JavaScript</span>
+            <span class="skill-tag" data-level="85">React.js</span>
+            <span class="skill-tag" data-level="80">Next.js</span>
+            <span class="skill-tag" data-level="75">Tailwind CSS</span>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="skill-group reveal" style="--delay: 0.1s">
+          <h3 class="skill-group-title">
+            <span class="skill-group-icon">⚙️</span> Backend
+          </h3>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="85">Node.js</span>
+            <span class="skill-tag" data-level="80">Express.js</span>
+            <span class="skill-tag" data-level="75">MongoDB</span>
+            <span class="skill-tag" data-level="70">PostgreSQL</span>
+            <span class="skill-tag" data-level="75">Firebase</span>
+            <span class="skill-tag" data-level="65">REST APIs</span>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-group reveal" style="--delay: 0.2s">
+          <h3 class="skill-group-title">
+            <span class="skill-group-icon">🛠️</span> Tools & Others
+          </h3>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="90">Git & GitHub</span>
+            <span class="skill-tag" data-level="80">VS Code</span>
+            <span class="skill-tag" data-level="70">Docker</span>
+            <span class="skill-tag" data-level="75">Figma</span>
+            <span class="skill-tag" data-level="65">AWS</span>
+            <span class="skill-tag" data-level="70">Linux</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Skill Bars -->
+      <div class="skill-bars reveal" style="--delay: 0.3s">
+        <h3 class="skill-bars-title">Proficiency Overview</h3>
+        <div class="skill-bar-item" id="bar-html">
+          <div class="skill-bar-header"><span>HTML / CSS</span><span class="skill-pct">95%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="95"></div></div>
+        </div>
+        <div class="skill-bar-item" id="bar-js">
+          <div class="skill-bar-header"><span>JavaScript / React</span><span class="skill-pct">90%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="90"></div></div>
+        </div>
+        <div class="skill-bar-item" id="bar-node">
+          <div class="skill-bar-header"><span>Node.js / Express</span><span class="skill-pct">85%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="85"></div></div>
+        </div>
+        <div class="skill-bar-item" id="bar-db">
+          <div class="skill-bar-header"><span>Databases</span><span class="skill-pct">75%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="75"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-label">Let's Connect</div>
+      <h2 class="section-title">Contact Me</h2>
+      <p class="section-sub">Have a project in mind or just want to say hi? I'd love to hear from you.</p>
+
+      <div class="contact-layout">
+
+        <!-- Contact Info Cards -->
+        <div class="contact-info reveal">
+          <a class="contact-card glass-card" href="mailto:amanraj@example.com" id="emailCard">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <div class="contact-label">Email</div>
+              <div class="contact-value">amanraj@example.com</div>
+            </div>
+          </a>
+          <a class="contact-card glass-card" href="https://github.com/amanraj" target="_blank" rel="noopener" id="githubCard">
+            <div class="contact-icon">🐙</div>
+            <div>
+              <div class="contact-label">GitHub</div>
+              <div class="contact-value">github.com/amanraj</div>
+            </div>
+          </a>
+          <a class="contact-card glass-card" href="https://linkedin.com/in/amanraj" target="_blank" rel="noopener" id="linkedinCard">
+            <div class="contact-icon">💼</div>
+            <div>
+              <div class="contact-label">LinkedIn</div>
+              <div class="contact-value">linkedin.com/in/amanraj</div>
+            </div>
+          </a>
+          <a class="contact-card glass-card" href="tel:+919999999999" id="phoneCard">
+            <div class="contact-icon">📞</div>
+            <div>
+              <div class="contact-label">Phone</div>
+              <div class="contact-value">+91 99999 99999</div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form glass-card reveal" id="contactForm" style="--delay: 0.15s" novalidate>
+          <h3 class="form-title">Send a Message</h3>
+          <div class="form-group">
+            <label for="nameInput">Your Name</label>
+            <input type="text" id="nameInput" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="emailInput">Your Email</label>
+            <input type="email" id="emailInput" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="messageInput">Message</label>
+            <textarea id="messageInput" rows="4" placeholder="What's on your mind?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="sendBtn">Send Message ✈️</button>
+          <p class="form-success" id="formSuccess">Thanks! I'll get back to you soon 🎉</p>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>© 2026 <strong>Aman Raj</strong> · Built with ❤️ using HTML, CSS & JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
